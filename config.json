@@ -1,15 +1,15 @@
 {
-  "backend_base": "https://api.vorta.tech",
+  "backend_base": "https://you-bitch.vorta.tech",
   "dramatip": {
     "aes_key_b64": "QC6Ir2trghxRAyyyWZEOEFR4GgLhnfQ4A19I3QBlQkc=",
     "base": "https://dramatip.net",
     "note": "DramaTip provider (added 2026-11-16): base rotates if the aggregator changes domain; aes_key_b64 is the static AES-256-GCM key from their web player used to decrypt episode-source blobs - rotate here if they re-key."
   },
   "fallback_bases": [
-    "https://you-bitch.vorta.tech",
+    "https://api.vorta.tech",
     "https://api1.vorta.tech"
   ],
   "note": "QPWatch remote config. Edit backend_base / sign_key_hex to patch the app without reinstalling the APK.",
   "sign_key_hex": "34f71687c9e846a34d79f36af0882b829aa038eaf50a4df5a27f293211652caf",
-  "updated_at": "2026-12-13"
+  "updated_at": "2026-12-14"
 }
